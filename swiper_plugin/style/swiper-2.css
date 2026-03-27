@@ -1,0 +1,80 @@
+#wrap {min-width:1200px;}
+#wrap header, #wrap footer {
+    background-color: #111; color: #fff;text-align: center; line-height: 100px;
+}
+#wrap header {}
+#wrap main {}
+#wrap main #hero {}
+#wrap main #hero .hero_bnr {}
+
+#wrap main #hero .hero_bnr .swiper_wrapper {}
+#wrap main #hero .hero_bnr .swiper_wrapper .swiper_slide {
+    background-size:cover; background-position: center;
+}
+#wrap main #hero .hero_bnr .swiper_wrapper .swiper_slide .txt {
+    text-align: center;
+    position: absolute; top: 50%; transform:translateY(-50%); width: 100%;
+}
+#wrap main #hero .hero_bnr .swiper_wrapper .swiper_slide .txt p {}
+#wrap main #hero .hero_bnr .swiper_wrapper .swiper_slide .txt h1 {
+    font-weight:700; line-height:1.7; font-size:1.5rem;
+}
+#wrap main #hero .hero_bnr .swiper_wrapper .slide1 {background-image:url(../imges/bnr1.jpg);}
+#wrap main #hero .hero_bnr .swiper_wrapper .slide2 {background-image:url(../imges/bnr2.jpg);}
+
+#wrap main #hero .hero_bnr .pagi_bar {
+    background-color: yellowgreen;
+}
+#wrap main #hero .hero_bnr .pagi_bar .pg {}
+#wrap main #hero .hero_bnr .pagi_bar .bar_bg {
+    width:200px; background:#555;height: 2px;
+}
+#wrap main #hero .hero_bnr .pagi_bar .bar_bg .bar {}
+
+#wrap main .best {}
+#wrap main .best h1 {}
+#wrap main .best p {}
+#wrap main .best #best_item {}
+#wrap main .best #best_item .best_swiper {
+    width:1100px; border: 2px solid red;margin:0 auto;
+}
+#wrap main .best #best_item .best_swiper .swiper_wrapper {}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide {}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide a {}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide a .photo {}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide a .photo img {width:100%;}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide a h2{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .swiper_slide .price {}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide1{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide2{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide3{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide4{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide5{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide6{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide7{}
+#wrap main .best #best_item .best_swiper .swiper_wrapper .slide8{}
+
+#wrap main .best {}
+
+
+
+#wrap footer .new {}
+#wrap footer .new .swiper {}
+#wrap footer .new .new_swiper {}
+#wrap footer .new .swiper .swiper_wrapper {}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide {transition:transform 1s;}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide-active {transform:scale(1.1);}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide-active a .photo ~ * {transform: scale(0.9);}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide-active a ~ * {transform: scale(0.9);}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide a {}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide .photo {}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide .photo img {width:100%;}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide h2 {}
+#wrap footer .new .swiper .swiper_wrapper .swiper_slide p {}
+
+#wrap footer .new .swiper .swiper_wrapper .slide1 {}
+#wrap footer .new .swiper .swiper_wrapper .slide2 {}
+#wrap footer .new .swiper .swiper_wrapper .slide3 {}
+#wrap footer .new .swiper .swiper_wrapper .slide4 {}
+#wrap footer .new .swiper .swiper_wrapper .slide5 {}
+#wrap footer .new .swiper .swiper_wrapper .slide6 {}

@@ -108,3 +108,27 @@ a ** b  (거듭제곱)
 2. `DOM변수.addEventListener('이벤트', 실행함수());`
     * `btn.addEventListener('click',function(){alert();});`
     * `btn.addEventListener('click',func1);`
+
+    ## Swiper Custom function
+    1. `renderFraction:funtion(){}`
+        * pagination:{} 안에 작성해야함.
+        * type:'fraction`일 때 사용 가능
+        * `const 변수명 = new Swiper(적용대상, {`
+            `el:'적용대상', `
+            `type:'fraction',`
+            `renderFraction:function(current, total){`
+                `let 변수 = <태그 class=${매개변수}><태그>`
+                `return 변수;`
+            }`
+        `})`
+
+## 슬라이드 변경 시 실행 되는 Custom 함수 `on:{}`
+* `new Swiper(대상, {옵션})`
+1. `init:function(){}`
+    * 슬라이드가 처음 시작할 때 실행 되는 함수
+    * `on:{ init:function(){}, },`
+2. `slideChangeTransition
+
+## 클래스 적용/해체 함수
+1. `요소.classList.add('적용클래스명');`
+2. `요소.classList.remove('삭제클래스명');`
